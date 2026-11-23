@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-23",
  "categories": [
   {
    "id": "film",
@@ -1275,7 +1275,6 @@
    "source": "claude",
    "image": "images/drama-2026-11-16b.jpg",
    "image_credit": "〈문무〉 이현욱·장혁·김강우·박성웅 · KBS 2TV",
-   "featured": true,
    "subtitle": "〈힘의 반지〉 시즌 3은 프라임 비디오 1위"
   },
   {
@@ -1605,6 +1604,1352 @@
    "image": "images/ai-2026-11-16.jpg",
    "image_credit": "〈Sanxingdui: Future Past〉·〈Niu Lai〉 · Cartoon Brew",
    "subtitle": "할리우드 편집자 77.5%는 이미 AI 사용"
+  },
+  {
+   "category": "film",
+   "date": "2026-11-23",
+   "issue": 3,
+   "title": "〈폭설〉, 치이카와 꺾고 첫 주말 31만",
+   "summary": "한국 미스터리 〈폭설〉이 6주 연속 주말 1위였던 일본 애니메이션을 끌어내렸고, 영진위는 10년 만에 중국 영화계와 IP 교류 행사를 열었습니다.",
+   "tags": [
+    "박스오피스",
+    "한중 교류",
+    "영화발전기금",
+    "프랜차이즈"
+   ],
+   "range": "2026년 11월 16일~23일",
+   "subtitle": "영진위, 10년 만에 한중 영화 IP 교류",
+   "highlights": [
+    "2027년 영화발전기금 1,643억 원 가운데 54.8%인 900억 원이 체육기금 전입금입니다.",
+    "로버트 패틴슨이 7대 제임스 본드로 확정됐고, 드니 빌뇌브가 연출합니다.",
+    "〈헝거게임〉 신작은 전 세계 개봉 성적 2억 2,500만 달러를 냈지만 한국에서는 첫 주말 3위였습니다."
+   ],
+   "items": [
+    {
+     "title": "〈폭설〉, 첫 주말 31만 명으로 박스오피스 1위",
+     "when": "11월 23일 집계 보도",
+     "important": true,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "김윤석·구교환 주연의 〈폭설〉이 첫 주말 31만 892명을 모아, 6주 연속 주말 1위를 지키던 〈극장판 치이카와: 인어 섬의 비밀〉을 2위로 밀어냈습니다."
+      },
+      {
+       "h": "",
+       "p": "쇼박스가 배급하고 루이스픽쳐스가 제작한 〈폭설〉은 11월 18일 개봉해 첫날 5만 8,038명으로 일일 1위에 올랐고, 11월 20~22일 주말을 지나 누적 42만 3,198명을 기록했습니다. 같은 주말 〈치이카와〉는 9만 1,328명을 더해 누적 306만 9,421명이 됐고, 〈헝거게임: 50번째 추첨의 날〉이 5만 9,015명으로 3위에 들었습니다."
+      },
+      {
+       "h": "",
+       "p": "〈폭설〉은 폭설로 고립된 시골 기차역에서 정체불명의 시신이 발견되면서 은퇴를 앞둔 역장과 후임자가 서로를 의심하는 89분 길이의 미스터리입니다. 홍의정·박선우 감독이 공동 연출로 시작했으나 박선우 감독이 건강상의 이유로 하차했고, 이후 홍의정 감독이 시나리오를 고쳐 후반 작업까지 맡았습니다."
+      },
+      {
+       "h": "",
+       "p": "〈치이카와〉는 9월 30일 개봉 뒤 11월 13~15일 주말까지 6주 연속 주말 1위를 지켰습니다. 〈폭설〉이 2주 차에도 1위를 지킬지는 11월 27~29일 주말 집계에서 확인됩니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "일간스포츠",
+       "url": "https://isplus.com/article/view/isp202611230011"
+      },
+      {
+       "name": "마이데일리",
+       "url": "https://www.mydaily.co.kr/page/view/2026112308032488190"
+      },
+      {
+       "name": "MTN",
+       "url": "https://news.mtn.co.kr/article/2026111909234430865"
+      },
+      {
+       "name": "MTN 제작 현장 기사",
+       "url": "https://news.mtn.co.kr/article/2026111216072045740"
+      },
+      {
+       "name": "머니투데이",
+       "url": "https://www.mt.co.kr/entertainment/2026/11/16/2026111609247270748"
+      }
+     ]
+    },
+    {
+     "title": "영진위 한중 IP 쇼케이스, 한국 24개사·중국 10개사 참여",
+     "when": "11월 16~18일 개최",
+     "important": true,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "한국과 중국 영화사들이 사흘 동안 약 100건의 일대일 비즈니스 미팅을 했습니다."
+      },
+      {
+       "h": "",
+       "p": "영화진흥위원회는 11월 16~18일 '2026 한-중 IP 쇼케이스'를 열었습니다. NEW·쇼박스·플러스엠 엔터테인먼트·바른손씨앤씨·스튜디오N·카카오엔터테인먼트 등 한국 제작·투자·배급사 24곳과 중국 영화사 10곳이 참여해 공동 개발·제작·투자·배급과 판권 거래를 논의했고, 17일에는 중국 측 15명이 NEW 사옥을 찾아 투자·배급 라인업과 제작 공간을 둘러봤습니다."
+      },
+      {
+       "h": "",
+       "p": "씨네21은 2016년 한한령으로 한국 영화계의 중국 진출이 막힌 뒤 10년 만에 열린 한중 영화산업 행사라고 전했습니다. NEW 김재민 영화사업부장은 정서적으로 보편적인 한국 작품을 장르 영화 중심으로 중국에서 리메이크하고 싶다고 밝혔고, 서동욱 대표는 드라마 〈태양의 후예〉의 한중 동시 방영을 성공 사례로 들었습니다."
+      },
+      {
+       "h": "",
+       "p": "한상준 영진위 위원장은 이런 교류의 장을 계속 열겠다고 밝혔습니다. 일대일 미팅에서 논의된 거래의 후속 계약 여부는 아직 공개되지 않았습니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "씨네21",
+       "url": "https://cine21.com/news/view/?mag_id=111311"
+      },
+      {
+       "name": "뉴스핌",
+       "url": "https://www.newspim.com/news/view/20261119001193"
+      }
+     ]
+    },
+    {
+     "title": "국회예산정책처 \"영화발전기금 재원, 입장권 부과금만으로는 한계\"",
+     "when": "11월 16일 보고서 발표",
+     "important": false,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "2027년 영화발전기금 1,643억 원 가운데 기금 스스로 버는 돈은 368억 원(22.4%)이고, 절반이 넘는 900억 원(54.8%)은 국민체육진흥기금에서 옵니다."
+      },
+      {
+       "h": "",
+       "p": "국회예산정책처는 11월 16일 「영화산업 육성정책·사업 평가」 보고서를 내고, 영화발전기금이 극장 입장권 가격의 3%를 걷는 부과금에 주로 기대는 구조를 지적했습니다. 해외 OTT 부담금과 투자 의무 사례를 참고해 안정적인 재원 방안을 마련하라고 권고했고, 중소 한국영화의 상영 기회 확대, 지역 독립·예술영화관 지원, 영화 관람권 지원의 한국영화·독립영화관 확대도 함께 제시했습니다."
+      },
+      {
+       "h": "",
+       "p": "입장권 부과금 수입은 2019년 546억 원에서 2025년 225억 원으로 줄었습니다. 2026년 1~10월 극장 관객은 1억 475만 명으로 전년보다 23.2% 늘었지만 2017~2019년 평균의 57.6%에 머물렀고, 관객이 극장에 덜 가는 이유로는 관람료 부담(67.7%)이 가장 많이 꼽혔습니다."
+      },
+      {
+       "h": "",
+       "p": "정부는 2027년 영화 제작·유통 지원에 올해 본예산보다 237억 원 많은 821억 원을 편성했으나, 기금 자체 수입은 2027년에 약 1억 원 늘어나는 데 그칠 전망입니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "비즈니스포스트",
+       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=452560"
+      },
+      {
+       "name": "창업일보",
+       "url": "https://www.news33.net/news/articleView.html?idxno=119383"
+      }
+     ]
+    },
+    {
+     "title": "로버트 패틴슨, 7대 제임스 본드로 확정",
+     "when": "11월 16일 발표",
+     "important": false,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "40세의 로버트 패틴슨이 일곱 번째 제임스 본드가 됩니다."
+      },
+      {
+       "h": "",
+       "p": "아마존 MGM 스튜디오는 11월 16일 드니 빌뇌브 감독의 007 신작 주연으로 패틴슨을 발표했습니다. 각본은 스티븐 나이트가 쓰고, 에이미 파스칼과 데이비드 헤이먼이 제작, 타냐 라포인트가 총괄 제작을 맡습니다."
+      },
+      {
+       "h": "",
+       "p": "오랫동안 시리즈를 이끈 바버라 브로콜리와 마이클 G. 윌슨이 2025년 창작 통제권을 아마존 MGM에 넘긴 뒤 처음 공개된 주연 캐스팅입니다. 패틴슨과 빌뇌브는 〈듄: 파트 3〉에서 함께 작업했습니다."
+      },
+      {
+       "h": "",
+       "p": "촬영 시작일과 개봉일은 아직 발표되지 않았습니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "About Amazon",
+       "url": "https://www.aboutamazon.com/news/entertainment/james-bond-robert-pattinson-cast-amazon-mgm-film"
+      },
+      {
+       "name": "ABC News",
+       "url": "https://abcnews.com/GMA/Culture/robert-pattinson-new-james-bond-amazon-mgm-studios/story?id=135776275"
+      }
+     ]
+    },
+    {
+     "title": "〈헝거게임: 50번째 추첨의 날〉, 북미 개봉 1억 2,000만 달러",
+     "when": "11월 22~23일 집계",
+     "important": false,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "〈헝거게임〉 시리즈 여섯 번째 영화가 북미 첫 주말 1억 2,000만 달러를 벌어, 2023년 전작의 개봉 성적 4,400만 달러를 크게 넘었습니다."
+      },
+      {
+       "h": "",
+       "p": "라이언스게이트의 〈헝거게임: 50번째 추첨의 날〉은 11월 20~22일 북미 4,018개 극장에서 1억 2,000만 달러, 해외 84개 지역에서 1억 500만 달러를 더해 전 세계 개봉 성적 2억 2,500만 달러를 기록했습니다(일요일 추정치). 북미 상위 10편 매출의 75.8%를 혼자 차지했고, 제작비는 마케팅비를 빼고 1억 5,000만 달러가 넘습니다."
+      },
+      {
+       "h": "",
+       "p": "젊은 헤이미치 애버내시를 주인공으로 원작 시리즈와 더 가깝게 이어지는 이야기이며, 분석가들은 여러 세대에 걸친 팬층과 인기 캐릭터의 귀환을 흥행 이유로 꼽았습니다. 시리즈 대부분을 연출한 프랜시스 로런스가 다시 감독을 맡았습니다."
+      },
+      {
+       "h": "",
+       "p": "관객 평가인 시네마스코어는 A-를 받았습니다. 한국에서는 첫 주말 5만 9,015명으로 3위에 그쳐, 북미와 반응 차이가 컸습니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "Variety Australia",
+       "url": "https://au.variety.com/2026/film/news/sunrise-on-the-reaping-box-office-hunger-games-opening-weekend-exceeds-expectations-42821/"
+      },
+      {
+       "name": "Seat42F",
+       "url": "https://seat42f.com/hunger-games-sunrise-on-the-reaping-weekend-box-office-november-22-2026/"
+      },
+      {
+       "name": "마이데일리",
+       "url": "https://www.mydaily.co.kr/page/view/2026112308032488190"
+      }
+     ]
+    }
+   ],
+   "takeaways": [
+    "1 · 외화와 장기 상영 애니메이션이 주도하던 11월 극장가에서 한국 장르 영화가 다시 1위를 가져왔습니다.",
+    "2 · 중국 시장 재개 논의가 정책 선언을 넘어 배급사 단위의 리메이크·공동 제작 협상으로 내려왔습니다.",
+    "3 · 관객이 늘어도 입장권 부과금 구조로는 기금이 버티기 어렵다는 점이 국회 기관 보고서로 공식화됐습니다.",
+    "전망 · OTT 부담금 같은 새 재원 논의가 2027년 영화 정책의 핵심 쟁점이 될 가능성이 큽니다."
+   ],
+   "watchlist": [
+    "〈폭설〉 2주 차 주말 관객 감소율",
+    "한중 IP 쇼케이스 일대일 미팅의 후속 계약 발표",
+    "영화발전기금 재원 확충을 위한 국회 입법 논의",
+    "〈헝거게임: 50번째 추첨의 날〉 북미 추수감사절 연휴 2주 차 성적"
+   ],
+   "videos": [],
+   "source": "claude",
+   "image": "images/film-2026-11-23.jpg",
+   "image_credit": "〈폭설〉 · 보그 코리아(쇼박스 제공)"
+  },
+  {
+   "category": "drama",
+   "date": "2026-11-23",
+   "issue": 3,
+   "title": "한중 FTA 타결, 드라마도 공동제작 대상",
+   "summary": "한중 FTA 후속협상 타결로 드라마가 한중 공동제작 대상에 들어갔고, 〈재혼 황후〉는 디즈니+ 글로벌 1위, 〈100일의 거짓말〉은 자체 최고 시청률을 기록했습니다.",
+   "tags": [
+    "한중 FTA",
+    "공동제작",
+    "디즈니+",
+    "시청률"
+   ],
+   "range": "2026년 11월 16일~23일",
+   "subtitle": "〈재혼 황후〉, 디즈니+ 글로벌 1위",
+   "highlights": [
+    "타결 다음 날인 19일 스튜디오드래곤 주가가 상한가(29.96%)를 기록했습니다.",
+    "tvN 〈100일의 거짓말〉이 14회 11.7%로 자체 최고 시청률을 경신했습니다.",
+    "애플TV가 〈슬로 호시스〉를 시즌 9·10까지 한꺼번에 갱신했습니다."
+   ],
+   "items": [
+    {
+     "title": "한중 FTA 후속협상 타결, 드라마도 공동제작 대상으로",
+     "when": "11월 18일 발표",
+     "important": true,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "2015년 발효된 한중 FTA에서 영화로만 한정됐던 공동제작 대상에 드라마가 들어갔습니다. 2018년 3월 협상을 시작한 지 8년 8개월 만의 타결입니다."
+      },
+      {
+       "h": "",
+       "p": "한국과 중국은 11월 18일(현지시간) 중국 선전에서 열린 이재명 대통령과 시진핑 주석의 정상회담을 계기로 FTA 서비스·투자 후속협상의 실질 타결을 발표했습니다. 공동제작 대상은 드라마·애니메이션·예능·다큐멘터리로 넓어지며, 중국산으로 인정받은 공동제작물은 수입 콘텐츠에 붙는 쿼터 같은 제한을 피할 수 있습니다. 중국은 영화·게임 분야의 최혜국대우와 사전심사 비차별 원칙도 처음으로 통상협정에 넣었습니다."
+      },
+      {
+       "h": "",
+       "p": "중국은 2016년 사드 배치 결정 이후 한국 드라마·음악·영화의 현지 진출을 제한해 왔지만 그 존재를 공식 인정한 적은 없습니다. 이번 합의에도 한국 드라마의 중국 방영을 직접 허용하는 내용은 들어 있지 않습니다. 그럼에도 시장은 중국 진출 기대를 반영해 19일 스튜디오드래곤 주가가 상한가(29.96%)로 마감했습니다."
+      },
+      {
+       "h": "",
+       "p": "협정문 법률 검토와 정식 서명, 발효 절차가 남아 있습니다. 한국드라마제작사협회 등 11개 단체가 모인 K콘텐츠산업협의회는 20일 공동 성명을 내고 신속한 서명·발효와 함께, 공동제작 확대가 실제 제작·투자로 이어지도록 현행 제도를 재검토해 달라고 요구했습니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "시사저널",
+       "url": "https://www.sisajournal.com/news/articleView.html?idxno=394568"
+      },
+      {
+       "name": "아시아경제",
+       "url": "https://view.asiae.co.kr/article/2026111818043911387"
+      },
+      {
+       "name": "세계일보",
+       "url": "https://www.segye.com/newsView/20261120508527"
+      },
+      {
+       "name": "한국경제",
+       "url": "https://www.hankyung.com/article/202611209550i"
+      },
+      {
+       "name": "MTN",
+       "url": "https://news.mtn.co.kr/article/2026112011155550579"
+      }
+     ]
+    },
+    {
+     "title": "〈재혼 황후〉, 공개 17일 만에 디즈니+ 글로벌 1위",
+     "when": "11월 21일 보도",
+     "important": true,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "디즈니+ 오리지널 〈재혼 황후〉가 공개 17일째인 11월 20일 디즈니+ 글로벌 TV쇼 부문 1위에 올랐고, 45개국에서 1위를 차지했습니다."
+      },
+      {
+       "h": "",
+       "p": "OTT 순위 집계 사이트 플릭스패트롤 기준으로, 11월 3일 공개된 뒤 2위권에 머물다 처음 정상에 올랐습니다. 신민아·주지훈·이종석·이세영이 출연하는 10부작으로, 디즈니는 공개 후 사흘간 디즈니+와 훌루에서 역대 로컬 오리지널 신작 가운데 가장 많이 시청됐다고 밝혔습니다."
+      },
+      {
+       "h": "",
+       "p": "원작 웹툰은 11월 기준 글로벌 누적 조회수 약 30억 회입니다. 제작진은 원작의 서구풍 궁정 배경을 사극으로 바꾸지 않고 그대로 옮겼습니다."
+      },
+      {
+       "h": "",
+       "p": "마지막 9·10회는 11월 25일 공개됩니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "스포츠경향",
+       "url": "https://sports.khan.co.kr/article/202611210835003/"
+      },
+      {
+       "name": "위키트리",
+       "url": "https://www.wikitree.co.kr/articles/1176539"
+      },
+      {
+       "name": "일간스포츠",
+       "url": "https://isplus.com/article/view/isp202611220067"
+      },
+      {
+       "name": "이투데이",
+       "url": "https://www.etoday.co.kr/news/view/2647783"
+      },
+      {
+       "name": "스포츠경향",
+       "url": "https://sports.khan.co.kr/article/202611171502003/"
+      }
+     ]
+    },
+    {
+     "title": "tvN 〈100일의 거짓말〉, 11.7%로 자체 최고 경신",
+     "when": "11월 23일 발표",
+     "important": false,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "tvN 20주년 특별기획 〈100일의 거짓말〉이 11월 22일 방송한 14회에서 전국 11.7%(최고 13.0%)로 자체 최고 시청률을 기록했습니다."
+      },
+      {
+       "h": "",
+       "p": "닐슨코리아 유료플랫폼 가구 기준으로, 전날 13회 10.0%보다 1.7%포인트 올랐고 지상파를 포함한 동시간대 전 채널 1위입니다. 굿데이터코퍼레이션 펀덱스의 11월 2주차(9~15일) TV-OTT 통합 드라마 화제성에서도 〈재혼 황후〉에 한 주 내줬던 1위를 되찾았고, 김유정·박진영이 출연자 화제성 1·2위에 올랐습니다."
+      },
+      {
+       "h": "",
+       "p": "경성의 소매치기가 밀정이 돼 조선총독부 통역관과 100일간 벌이는 첩보 로맨스로, 스튜디오드래곤과 낭만크루가 제작했습니다. 11월 11일 열린 2026 방송콘텐츠대상에서는 전체 대상을 받았습니다."
+      },
+      {
+       "h": "",
+       "p": "16부작 가운데 두 회가 남아 다음 주 종영합니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "이투데이",
+       "url": "https://www.etoday.co.kr/news/view/2651436"
+      },
+      {
+       "name": "톱스타뉴스",
+       "url": "https://www.topstarnews.net/news/articleView.html?idxno=16282740"
+      },
+      {
+       "name": "머니투데이",
+       "url": "https://www.mt.co.kr/entertainment/2026/11/16/2026111620457229818"
+      },
+      {
+       "name": "스타뉴스",
+       "url": "https://www.starnewskorea.com/broadcast-drama/2026/11/18/2026111809570212068"
+      }
+     ]
+    },
+    {
+     "title": "애플TV 〈슬로 호시스〉, 시즌 9·10 동시 갱신",
+     "when": "11월 16일 발표",
+     "important": false,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "원작 소설이 시즌 8에서 모두 소진되는데도 애플TV가 〈슬로 호시스〉를 시즌 9와 10까지 한꺼번에 갱신했습니다."
+      },
+      {
+       "h": "",
+       "p": "믹 헤런의 '슬라우 하우스' 소설을 각색한 첩보 시리즈로, 게리 올드먼이 잭슨 램을 연기합니다. 여덟 번째 소설 〈Bad Actors〉를 옮긴 시즌 7은 2027년 공개 예정이고, 아홉 번째 소설 〈Clown Town〉을 옮긴 시즌 8은 2028년 공개를 목표로 촬영 중입니다."
+      },
+      {
+       "h": "",
+       "p": "이 시리즈는 에미상 3개와 영국 아카데미 TV상 5개를 받았습니다. 출연자 올리비아 쿡이 시즌 8을 마지막 시즌이라고 언급하면서 종영 관측이 나온 상황이었습니다."
+      },
+      {
+       "h": "",
+       "p": "매년 한 시즌씩 공개하는 흐름이 이어지면 최소 2030년까지 방영됩니다. 애플은 시즌 9·10이 무엇을 각색할지 밝히지 않았습니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "TVLine",
+       "url": "https://www.tvline.com/2317457/slow-horses-renewed-season-9-10-apple-tv/"
+      },
+      {
+       "name": "The Irish News(PA)",
+       "url": "https://www.irishnews.com/entertainment/seasons-nine-and-10-of-slow-horses-confirmed-by-apple-tv-GVUSUIGTVNOSZHP2DL56BNOFHY/"
+      }
+     ]
+    },
+    {
+     "title": "넷플릭스 〈The Body〉, 첫 5일 510만 뷰",
+     "when": "11월 17일 발표",
+     "important": false,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "11월 11일 공개된 넷플릭스 시리즈 〈The Body〉가 첫 5일 동안 510만 뷰를 기록했습니다."
+      },
+      {
+       "h": "",
+       "p": "〈언더 더 브리지〉의 퀸 셰퍼드가 만든 8부작으로, 넷플릭스 공식 톱10에서 해당 주 영어 TV 부문 3위에 올랐습니다."
+      },
+      {
+       "h": "",
+       "p": "공개 직후 작품이 신성모독적이라며 삭제를 요구하는 청원이 시작됐습니다."
+      },
+      {
+       "h": "",
+       "p": "넷플릭스는 시즌 2 갱신 여부를 아직 발표하지 않았습니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "What's on Netflix",
+       "url": "https://www.whats-on-netflix.com/news/the-body-just-got-its-first-official-netflix-numbers-heres-what-they-mean-for-season-2/"
+      },
+      {
+       "name": "Variety",
+       "url": "https://variety.com/2026/tv/news/the-body-ratings-netflix-views-1236950624/"
+      },
+      {
+       "name": "Deadline",
+       "url": "https://deadline.com/2026/11/netflix-the-body-petition-remove-blasphemous-anti-christian-1237229570"
+      }
+     ]
+    }
+   ],
+   "takeaways": [
+    "1 · 방영 허용 없이도 공동제작 통로가 열려, 한국 제작사의 중국 협업은 공동제작 형태로 먼저 움직일 가능성이 큽니다.",
+    "2 · 서구풍 로맨스판타지 원작을 그대로 옮긴 작품이 글로벌 1위에 오르면서 웹툰·웹소설 IP의 장르 폭이 넓어지고 있습니다.",
+    "3 · 주말 케이블 드라마가 두 자릿수 시청률과 화제성 1위를 함께 지키며 OTT 공세 속에서도 TV 편성의 힘을 보여 줍니다.",
+    "4 · 원작이 끝나도 시즌을 늘리는 결정은 검증된 장수 시리즈에 투자를 몰아주는 스트리머 전략을 보여 줍니다."
+   ],
+   "watchlist": [
+    "한중 FTA 정식 서명·발효 일정과 공동제작 세부 조건",
+    "〈재혼 황후〉 11월 25일 최종회 이후 글로벌 성적",
+    "〈100일의 거짓말〉 최종회 시청률",
+    "〈The Body〉 시즌 2 갱신 여부"
+   ],
+   "videos": [],
+   "source": "claude",
+   "image": "images/drama-2026-11-23.jpg",
+   "image_credit": "한중 FTA 실질타결 · 세계일보",
+   "featured": true
+  },
+  {
+   "category": "mv",
+   "date": "2026-11-23",
+   "issue": 2,
+   "title": "그래미 뮤직비디오 후보, 〈Storm〉 등 5편",
+   "summary": "2027 그래미 최우수 뮤직비디오 후보 5편이 정해졌고, 케이팝에서는 빅뱅 〈BiiiG〉가 MAMA 베스트 뮤직비디오를 받았으며, 비틀스는 배우 오언 쿠퍼를 내세운 〈In My Life〉 신작 뮤직비디오를 공개했습니다.",
+   "tags": [
+    "그래미",
+    "MAMA",
+    "케이팝",
+    "카탈로그 뮤직비디오"
+   ],
+   "range": "2026년 11월 16일~23일",
+   "subtitle": "빅뱅 〈BiiiG〉, MAMA 베스트 뮤직비디오",
+   "highlights": [
+    "그래미 후보에 데이브 마이어스, 크리스천 브레슬라워, 랜스 오펜하임 등 감독 5팀이 이름을 올렸습니다.",
+    "빅뱅은 2026 MAMA에서 4관왕에 올랐고 신곡 〈기립 (GiiiRIP)〉 무대를 처음 공개했습니다.",
+    "비틀스 〈In My Life〉 뮤직비디오는 〈소년의 시간〉의 16세 배우 오언 쿠퍼가 주연을 맡았습니다."
+   ],
+   "items": [
+    {
+     "title": "2027 그래미 최우수 뮤직비디오 후보 5편 발표",
+     "when": "11월 16일 발표",
+     "important": true,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "이달 초 UK 뮤직비디오 어워즈(UKMVA)에서 5관왕에 오른 로맹 가브라스 감독의 〈Storm〉이 그래미 최우수 뮤직비디오 후보에도 올랐습니다."
+      },
+      {
+       "h": "",
+       "p": "레코딩 아카데미가 11월 16일 발표한 후보는 피비 브리저스 〈Lost Boys〉(랜스 오펜하임·파블로 로차트 감독), GENER8ION과 영 린 〈STORM〉(로맹 가브라스 감독), 아리아나 그란데 〈hate that i made you love me〉(크리스천 브레슬라워 감독), 레이 〈Click Clack Symphony〉(데이브 마이어스 감독), 로살리아가 비요크·이브 튜머와 함께한 〈Berghain〉(니콜라스 멘데스 감독) 5편입니다. 이 상은 아티스트와 함께 뮤직비디오 감독과 프로듀서에게 돌아갑니다."
+      },
+      {
+       "h": "",
+       "p": "후보곡의 아티스트 가운데 레이는 이번 그래미에서 가장 많은 11개 부문, 로살리아는 두 번째로 많은 9개 부문 후보에 올랐습니다. 최우수 뮤직 필름 부문에는 제임스 캐머런과 빌리 아일리시가 함께 연출한 공연 영화, 모건 네빌 감독의 폴 매카트니 다큐멘터리, 바즈 루어만 감독의 엘비스 프레슬리 공연 영화 등이 올랐습니다."
+      },
+      {
+       "h": "",
+       "p": "시상식은 2027년 2월 7일 로스앤젤레스 크립토닷컴 아레나에서 열립니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "Promonews",
+       "url": "https://www.promonews.tv/news/2026/11/19/best-music-video-nominations-2027-grammy-awards-announced/97041"
+      },
+      {
+       "name": "The Fader",
+       "url": "https://www.thefader.com/2026/11/16/2027-grammy-nominations-raye-underscores"
+      }
+     ]
+    },
+    {
+     "title": "빅뱅 〈BiiiG〉, 2026 MAMA 베스트 뮤직비디오 수상",
+     "when": "11월 21일 시상",
+     "important": true,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "데뷔 20주년 기념 싱글로 낸 빅뱅의 〈BiiiG〉가 2026 MAMA 어워즈에서 유튜브와 함께 시상하는 베스트 뮤직비디오 상을 받았습니다."
+      },
+      {
+       "h": "",
+       "p": "시상식은 11월 20일과 21일 이틀 동안 일본 오사카 교세라 돔에서 열렸습니다. 이 부문 후보는 빅뱅 〈BiiiG〉, 방탄소년단 〈2.0〉, 화사 〈Good Goodbye〉, 아이들 〈Mono〉, 미야오 〈Ddi Ro Ri〉였습니다. 빅뱅은 뮤직 비저너리 오브 더 이어, 팬스 초이스, 태양의 베스트 댄스 퍼포먼스 남자 솔로까지 4관왕에 올랐습니다."
+      },
+      {
+       "h": "",
+       "p": "〈BiiiG〉는 빅뱅 데뷔 20주년을 맞아 8월 19일 공개된 싱글입니다. 빅뱅은 시상식 전날 공개한 신곡 〈기립 (GiiiRIP)〉 무대를 이날 처음 선보였습니다. 대상 격인 올해의 아티스트와 올해의 앨범(〈Arirang〉)은 방탄소년단, 올해의 노래는 코르티스 〈RedRed〉가 받았습니다."
+      },
+      {
+       "h": "",
+       "p": "빅뱅은 11월 27일부터 29일까지 같은 교세라 돔에서 오사카 공연을 엽니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "뉴스1",
+       "url": "https://www.news1.kr/entertain/music/6361631"
+      },
+      {
+       "name": "스타데일리뉴스",
+       "url": "https://www.stardailynews.co.kr/news/articleView.html?idxno=602774"
+      },
+      {
+       "name": "싱글리스트",
+       "url": "https://www.slist.kr/news/articleView.html?idxno=783741"
+      },
+      {
+       "name": "Forbes via Yahoo",
+       "url": "https://www.yahoo.com/entertainment/music/articles/mama-awards-2026-full-list-150457132.html"
+      }
+     ]
+    },
+    {
+     "title": "비틀스 〈In My Life〉, 오언 쿠퍼 주연 신작 뮤직비디오 공개",
+     "when": "11월 19일 공개",
+     "important": false,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "1965년 곡인 비틀스 〈In My Life〉의 새 뮤직비디오 주연은 넷플릭스 〈소년의 시간(Adolescence)〉으로 에미상·골든글로브·영국 아카데미상을 받은 16세 배우 오언 쿠퍼입니다."
+      },
+      {
+       "h": "",
+       "p": "올리비에상을 두 번 받은 극작가 겸 감독 제시카 스웨일과 이리나 알렉시우가 공동 연출했고, 리버풀 현지에서 촬영했습니다. 1940년대 공원에서 시작된 만남부터 현재의 100세 생일 파티까지, 우쿨렐레 하나가 한 가족의 여러 세대를 잇는 이야기입니다. 머지강, 성공회 대성당, 스트로베리 필드 같은 리버풀 명소가 나오고 〈Abbey Road〉 앨범 표지와 영화 〈A Hard Day's Night〉를 떠올리게 하는 장면도 들어갔습니다."
+      },
+      {
+       "h": "",
+       "p": "이 영상은 10월에 나온 〈Rubber Soul〉 스페셜 에디션 발매에 맞춰 공개됐습니다. 애플 코어는 이 작품을 리버풀과, 세대를 넘어 사람을 잇는 음악의 힘을 기리는 영상이라고 소개했습니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "The Beatles 공식 사이트",
+       "url": "https://www.thebeatles.com/my-life-official-music-video-starring-owen-cooper-out-now"
+      },
+      {
+       "name": "The Irish News(PA)",
+       "url": "https://www.irishnews.com/entertainment/owen-cooper-stars-in-new-beatles-music-video-for-in-my-life-A6DWUK7PYRNXXC3EQXULUBHEFY/"
+      },
+      {
+       "name": "uDiscover Music",
+       "url": "https://www.udiscovermusic.com/?p=2770775"
+      }
+     ]
+    }
+   ],
+   "takeaways": [
+    "1 · 그래미 후보 5편 중 4편이 데이브 마이어스, 크리스천 브레슬라워처럼 이미 이름이 알려진 감독의 작품이라, 큰 시상식에서는 아직도 검증된 감독이 유리합니다.",
+    "1 · 〈Storm〉이 UKMVA에 이어 그래미 후보까지 오르면서, 공개 뒤 반년 넘게 영상 하나가 시상식 시즌을 이끄는 모습이 이어지고 있습니다.",
+    "3 · 오래된 곡을 다시 낼 때 유명 배우와 극작가 출신 감독을 내세운 새 뮤직비디오를 만드는 일이 카탈로그 마케팅의 한 방식으로 자리 잡고 있습니다.",
+    "전망 · 2월 7일 그래미까지 후보작과 감독들이 광고·장편 연출 계약에서 얼마나 주목받는지 지켜볼 만합니다."
+   ],
+   "watchlist": [
+    "2027년 2월 7일 그래미 최우수 뮤직비디오 수상작",
+    "빅뱅 신곡 〈기립 (GiiiRIP)〉 뮤직비디오 반응",
+    "그래미 후보 감독들의 소속사 계약·영입 소식"
+   ],
+   "videos": [
+    {
+     "title": "GENER8ION 〈STORM〉 starring Yung Lean",
+     "url": "https://www.youtube.com/watch?v=x6_mbnsh6VU",
+     "note": "로맹 가브라스 감독, 그래미 최우수 뮤직비디오 후보"
+    },
+    {
+     "title": "빅뱅 〈BiiiG〉",
+     "url": "https://www.youtube.com/watch?v=L8ZnXgbyUuc",
+     "note": "2026 MAMA 베스트 뮤직비디오"
+    },
+    {
+     "title": "The Beatles 〈In My Life〉 (2026 Mix)",
+     "url": "https://www.youtube.com/watch?v=KePvp0-hcn0",
+     "note": "제시카 스웨일·이리나 알렉시우 감독, 오언 쿠퍼 주연"
+    }
+   ],
+   "source": "claude",
+   "image": "images/mv-2026-11-23.jpg",
+   "image_credit": "GENER8ION 〈STORM〉 · YouTube"
+  },
+  {
+   "category": "ad",
+   "date": "2026-11-23",
+   "issue": 2,
+   "title": "코카콜라, 미국 연말 광고에서 AI 뺐다",
+   "summary": "생성형 AI 광고로 두 해 연속 논쟁을 부른 코카콜라가 미국 연말 캠페인을 실사 촬영으로 바꿨고, 덴츠는 3분기 역성장 끝에 연간 전망을 낮췄습니다.",
+   "tags": [
+    "연말 캠페인",
+    "AI 제작",
+    "홀딩컴퍼니 실적",
+    "제일기획"
+   ],
+   "range": "2026년 11월 16일~23일",
+   "subtitle": "덴츠, 연간 성장 전망 -1%로 하향",
+   "highlights": [
+    "아마존은 슈워제네거가 산타로 나오는 60초 광고를 12월 2일 공개되는 자사 영화와 엮었습니다.",
+    "제일기획의 삼성화재 '더핏' 캠페인은 공개 한 달여 만에 온라인 조회수 1,500만 회를 넘었습니다.",
+    "코카콜라 미국 미디어 대행은 12월 1일부터 단계적으로 옴니콤이 맡습니다."
+   ],
+   "items": [
+    {
+     "title": "코카콜라 〈Enjoy Joy〉, 생성형 AI 대신 실사 촬영으로 돌아온 미국 연말 광고",
+     "when": "11월 19일 공개",
+     "important": true,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "두 해 연속 생성형 AI로 연말 광고를 만들었던 코카콜라가 올해 미국 캠페인은 배우와 실제 촬영으로 만들었습니다."
+      },
+      {
+       "h": "",
+       "p": "코카콜라는 11월 19일 미국 연말 캠페인 〈Enjoy Joy〉를 공개했습니다. WPP Open X 안에서 오길비가 이끌었고, 폴 덱터(Paul Dektor) 감독이 연출, 메이얀 프로덕션(Mayan Productions)이 제작했습니다. 가족과 친구들이 마당에서 미식축구공을 던지고 칠면조를 튀기고 식탁에 모이는 장면을 담았으며, 30초·15초·6초 버전과 히스패닉 시청자용 버전이 TV·스트리밍·디지털·소셜에 나갑니다."
+      },
+      {
+       "h": "",
+       "p": "코카콜라는 2024년과 2025년 〈Holidays Are Coming〉 트럭 광고를 생성형 AI로 다시 만들었고, 두 번 모두 소비자 반응이 크게 엇갈렸습니다. 이번 캠페인은 2025년에 시작한 '리프레시 유어 홀리데이(Refresh Your Holidays)' 플랫폼을 잇는 작업으로, 메타·틱톡·핀터레스트·유튜브 크리에이터 협업과 소셜 시리즈 〈Grandma's Holiday Table〉이 함께 나갑니다."
+      },
+      {
+       "h": "",
+       "p": "코카콜라의 북미 미디어 대행은 12월 1일부터 단계적으로 옴니콤으로 넘어가고, 글로벌 크리에이티브는 계속 WPP Open X가 맡습니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "Marketing Dive",
+       "url": "https://marketingdive.com/news/coca-cola-pivots-from-divisive-ai-generated-ads-for-holiday-campaign/875215"
+      },
+      {
+       "name": "B&T",
+       "url": "https://www.bandt.com.au/coca-cola-ditches-ai-for-new-us-holiday-campaign/"
+      },
+      {
+       "name": "DesignRush",
+       "url": "https://news.designrush.com/coca-cola-ogilvy-wpp-enjoy-joy-holiday-ads"
+      },
+      {
+       "name": "Adweek",
+       "url": "https://www.adweek.com/creativity/ai-is-off-the-festive-dinner-menu-in-cokes-2026-holiday-ad/"
+      }
+     ]
+    },
+    {
+     "title": "덴츠, 3분기 유기적 매출 3.7% 감소에 연간 전망 하향",
+     "when": "11월 16일 실적 발표",
+     "important": true,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "세계 주요 광고 그룹 가운데 하나인 덴츠가 올해 연간 유기적 성장률 전망을 '0~1% 성장'에서 '약 -1%'로 낮췄습니다."
+      },
+      {
+       "h": "",
+       "p": "덴츠는 11월 16일 2026회계연도 3분기(7~9월) 실적을 발표했습니다. 3분기 유기적 매출은 지난해보다 3.7% 줄었고, 순매출은 2,841억 엔으로 1.8% 감소했습니다. 1~9월 조정 영업이익은 8.1% 줄었고 영업이익률은 11.8%였습니다. 지역 가운데서는 아시아태평양만 3분기 유기적 성장률 10.3%로 늘었습니다."
+      },
+      {
+       "h": "",
+       "p": "덴츠는 미주와 유럽·중동·아프리카에서 큰 광고주를 잃거나 광고주가 지출을 줄인 것을 부진의 원인으로 들었고, 사노 다케시 CEO는 경기 불확실성 속에 광고주들이 투자에 신중해졌다고 설명했습니다. 비용 절감을 위해 예고했던 약 3,400명 감원은 예정보다 빨리 마무리했습니다."
+      },
+      {
+       "h": "",
+       "p": "덴츠는 같은 발표에서 스포츠·엔터테인먼트 사업을 경영진 차원의 중점 분야로 올리고 담당 조직을 새로 꾸렸습니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "MediaPost",
+       "url": "https://www.mediapost.com/publications/article/419461/dentsu-reports-q3-dip-media-returns-to-positive-t.html"
+      },
+      {
+       "name": "medianews4u",
+       "url": "https://www.medianews4u.com/dentsu-reports-3-7-organic-revenue-decline-in-q3-fy2026-india-supports-apac-growth-recovery/"
+      },
+      {
+       "name": "MarketingDirecto",
+       "url": "https://www.marketingdirecto.com/marketing-general/agencias/dentsu-arroja-brazos-ia-dar-fuelle-crecimiento"
+      },
+      {
+       "name": "BigGo Finance",
+       "url": "https://finance.biggo.com/news/JP_4324.T_2026-11-16"
+      },
+      {
+       "name": "adgully",
+       "url": "https://www.adgully.com/post/23954/dentsu-q3-organic-revenue-falls-37-as-margins-compress-india-growth-powers-apac-rebound"
+      }
+     ]
+    },
+    {
+     "title": "아마존, 슈워제네거 산타 광고로 자사 연말 영화와 쇼핑을 함께 홍보",
+     "when": "11월 16일 공개",
+     "important": false,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "아놀드 슈워제네거가 아마존 프라임으로 배송받은 산타 옷을 입고 뉴욕 거리에 숨어드는 60초 광고가 블랙프라이데이 주간을 앞두고 나왔습니다."
+      },
+      {
+       "h": "",
+       "p": "아마존은 11월 16일 프라임 연말 광고 〈Santa Schwarzenegger〉를 공개했습니다. 슈워제네거가 본인 역으로 나와 파파라치를 피하려고 산타 옷을 입는 내용이며, 프라임 비디오가 12월 2일 공개하는 연말 영화 〈The Man with the Bag〉의 설정을 그대로 가져왔습니다. 슈워제네거는 이 영화에서도 산타를 연기합니다."
+      },
+      {
+       "h": "",
+       "p": "광고는 프라임 배송과 아마존 락커 같은 쇼핑 서비스와 자사 영화 홍보를 한 편에 묶었습니다. 아마존은 3분기 광고 매출이 196억 달러였고, 자사 콘텐츠를 광고 소재로 쓰는 방식을 이어 가고 있습니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "Marketing Dive",
+       "url": "https://marketingdive.com/news/amazon-puts-arnold-schwarzenegger-in-santa-suit-to-extend-holiday-push/874675"
+      },
+      {
+       "name": "Adweek",
+       "url": "https://www.adweek.com/commerce/arnold-schwarzenegger-finally-lands-the-role-of-santa-in-amazons-holiday-ad/"
+      },
+      {
+       "name": "PPC Land",
+       "url": "https://ppc.land/schwarzenegger-plays-santa-in-amazons-prime-ad-and-its-december-2-film"
+      }
+     ]
+    },
+    {
+     "title": "제일기획·삼성화재 '더핏' 캠페인, 온라인 조회수 1,500만 회",
+     "when": "11월 19일 발표",
+     "important": false,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "보험 상품 광고가 드라마 형식의 디지털 필름으로 온라인 조회수 1,500만 회를 넘겼고, 그중 한 편은 600만 회를 기록했습니다."
+      },
+      {
+       "h": "",
+       "p": "제일기획은 11월 19일 삼성화재의 조립형 보험 상품 '더핏(THE FIT)' 캠페인의 온라인 누적 조회수가 1,500만 회를 넘었다고 밝혔습니다. 캠페인은 10월에 공개됐고, TV 광고 1편과 〈가족여행주의보〉, 〈아무래도 로맨스〉, 〈마이너스가 체질〉 등 디지털 필름으로 이뤄졌습니다. 〈가족여행주의보〉 한 편이 600만 회를 차지했습니다."
+      },
+      {
+       "h": "",
+       "p": "TV 광고는 3D와 AI로 큐브 모양의 보장 모듈을 만들어 건강보험에 주택·운전자·간병 보장을 골라 붙이는 상품 구조를 보여 줍니다. 디지털 필름은 여행·연애·직장 같은 일상 소재를 드라마로 풀었고, 삼성화재는 이 영상을 전속 설계사 교육 자료로도 쓰고 있습니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "아시아경제",
+       "url": "https://view.asiae.co.kr/article/2026111908274614505"
+      },
+      {
+       "name": "디지털 인사이트",
+       "url": "https://ditoday.com/?p=157759"
+      },
+      {
+       "name": "헤럴드경제",
+       "url": "https://biz.heraldcorp.com/article/10942120"
+      }
+     ]
+    }
+   ],
+   "takeaways": [
+    "1 · 내부 성과 지표보다 소비자 반발이 대형 광고주의 제작 방식을 바꾼 사례로 볼 수 있습니다.",
+    "2 · 미주·유럽 광고주 이탈이 이어지면서 덴츠의 해외 사업 재편 압박이 커지고 있습니다.",
+    "3 · 스트리밍을 가진 커머스 기업은 자사 콘텐츠를 광고 소재로 바로 돌려 쓰는 구조를 갖췄습니다.",
+    "전망 · 올 연말 광고는 AI를 쓰더라도 화면에 드러내기보다 제작 공정 안에 감추는 방향이 늘어날 가능성이 있습니다."
+   ],
+   "watchlist": [
+    "코카콜라 북미 미디어의 옴니콤 이관(12월 1일부터 단계 시행)",
+    "덴츠 4분기 미주·유럽 실적과 해외 사업 정리 진행",
+    "〈The Man with the Bag〉 12월 2일 공개 뒤 아마존 연말 캠페인 성과"
+   ],
+   "videos": [
+    {
+     "title": "Coca-Cola 〈Enjoy Joy〉",
+     "url": "https://www.youtube.com/watch?v=DqV0bcaIzNc",
+     "note": "B&T 기사에 삽입된 캠페인 영상"
+    }
+   ],
+   "source": "claude",
+   "image": "images/ad-2026-11-23.jpg",
+   "image_credit": "Coca-Cola 〈Enjoy Joy〉 · YouTube"
+  },
+  {
+   "category": "ai",
+   "date": "2026-11-23",
+   "issue": 4,
+   "title": "핀처·넷플릭스 신작, 생성형 AI 논란",
+   "summary": "할리우드 대작의 생성형 AI 사용이 개봉 전 관객 반발로 번졌고, 애니메이션 영화제들은 AI 출품 기준을 두고 입장이 갈렸습니다.",
+   "tags": [
+    "생성형 AI",
+    "넷플릭스",
+    "영화제",
+    "AI 장편"
+   ],
+   "range": "2026년 11월 16일~23일",
+   "subtitle": "맨체스터 애니영화제, 2027년부터 AI 출품 금지",
+   "highlights": [
+    "한국 AI 장편 〈라파엘〉이 11월 25일 롯데시네마 단독 개봉을 앞두고 있으며, 러닝타임은 138분입니다.",
+    "네온은 오픈AI 소재 영화 〈Artificial〉 포스터를 AI 그림처럼 손으로 그리고 'Artwork made by Humans' 표시를 붙였습니다.",
+    "이번 주에는 AI 작품의 흥행·매출 지표가 새로 나오지 않았고, 첫 시험대는 11월 25일과 12월 4일 개봉입니다."
+   ],
+   "items": [
+    {
+     "title": "핀처 〈The Further Mis-Adventures of Cliff Booth〉, 생성형 AI 사용 논란",
+     "when": "11월 19~21일 보도",
+     "important": true,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "데이비드 핀처 감독이 연출하고 넷플릭스가 배급하는 〈The Further Mis-Adventures of Cliff Booth〉가 개봉 전부터 생성형 AI 사용 논란에 휩싸였습니다. 이 영화를 보다가 극장을 나왔다는 한 영화감독의 X 게시물은 조회수가 약 100만 회에 이르렀습니다."
+      },
+      {
+       "h": "",
+       "p": "이 영화는 쿠엔틴 타란티노가 각본을 쓴 〈원스 어폰 어 타임 인 할리우드〉의 속편으로, 11월 25일 아이맥스로 개봉하고 12월 23일 넷플릭스에 공개됩니다. 언론 시사 뒤 Next Best Picture 리뷰가 여러 시퀀스에서 생성형 AI 흔적을 지적했고, 크레딧에 'generative supervisor'라는 직함이 올라 있다는 점도 알려졌습니다. 일부 영화 팬 사이에서는 관람 거부 움직임도 나왔습니다."
+      },
+      {
+       "h": "",
+       "p": "핀처 감독은 11월 19일 LA타임스 인터뷰에서 자신은 러다이트가 아니어서 미지의 것을 두려워하지 않는다고 말했고, 이미 존재하는 기술을 쓰지 말아야 하느냐고 되물었습니다. 블룸버그는 앞서 핀처 감독이 브래드 피트 주연작에 벤 애플렉이 공동 창업한 InterPositive의 도구를 썼다고 보도했으며, 넷플릭스는 올해 이 회사를 최대 6억 달러에 인수했습니다. InterPositive의 도구는 이미 촬영한 영상에서 불필요한 요소를 지우거나 배경을 조정하는 용도입니다. 넷플릭스는 AI 사용 여부에 대해 입장을 내지 않았습니다."
+      },
+      {
+       "h": "",
+       "p": "11월 25일 아이맥스 개봉 성적과 12월 23일 넷플릭스 공개 뒤 반응이 논란의 영향을 보여 줄 첫 지표가 됩니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/movies/david-fincher-cliff-booth-ai-criticism/"
+      },
+      {
+       "name": "Kotaku",
+       "url": "https://kotaku.com/critics-arent-happy-with-david-fincher-generative-ai-tarantino-cliff-booth-sequel-2000758811"
+      },
+      {
+       "name": "World of Reel",
+       "url": "https://www.worldofreel.com/blog/2026/11/20/cliff-booth-ai-controversy-sparks-boycott-calls-david-fincher-responds-i-dont-fear-the-unknown"
+      }
+     ]
+    },
+    {
+     "title": "애니메이션 영화제, 생성형 AI 출품 기준 갈라져",
+     "when": "11월 13일 발표, 11월 20일 보도",
+     "important": true,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "영국 맨체스터 애니메이션 영화제(MAF)가 2027년 경쟁 부문부터 생성형 AI로 만든 작품을 받지 않기로 했습니다."
+      },
+      {
+       "h": "",
+       "p": "MAF는 11월 13일 올해 수상작을 발표하면서 2027년 출품 공모를 열고 새 규정을 공개했습니다. 생성형 AI 모델이 최종 영상의 일부라도 만들거나 바꾼 작품은 출품 자격이 없으며, 판정에 이의가 있으면 증빙을 내 재심을 요청할 수 있습니다. 반면 안시 영화제의 마르셀 장 예술감독은 AI 사용 방식에 따라 사례별로 판단하겠다며 아직 영화제 차원의 규정은 두지 않았고, 오타와 영화제의 크리스 로빈슨 예술감독은 출품작에 'AI 활용' 표시 선택지를 두되 창작자의 의도를 존중하겠다고 밝혔습니다."
+      },
+      {
+       "h": "",
+       "p": "MAF의 스티브 헨더슨 디렉터는 올해 생성형 AI 출품작이 역대 가장 많았다고 밝혔고, 오픈 모델의 윤리 문제와 독창성 부족을 금지 이유로 들었습니다. 로빈슨 예술감독은 일부 출품자가 AI 사용을 밝히지 않는다고 말했습니다."
+      },
+      {
+       "h": "",
+       "p": "MAF는 다음 공모에서 출품자에게 AI 사용에 관한 정보를 더 자세히 요구할 예정이며, 마르셀 장 예술감독은 앞으로 AI 전용 부문을 둘 가능성도 언급했습니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "Cartoon Brew",
+       "url": "https://www.cartoonbrew.com/artificial-intelligence/annecy-ottawa-manchester-festival-programmers-artificial-intelligence-269655.html"
+      },
+      {
+       "name": "Señal News",
+       "url": "https://senalnews.com/en/events/manchester-animation-festival-unveils-2026-winners-"
+      }
+     ]
+    },
+    {
+     "title": "한국 AI 장편 〈라파엘〉, 25일 롯데시네마 단독 개봉 앞둬",
+     "when": "11월 15~16일 보도",
+     "important": false,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "실제 배우를 한 장면도 촬영하지 않은 138분 길이의 한국 AI 장편 〈라파엘〉이 11월 25일 극장에 걸립니다."
+      },
+      {
+       "h": "",
+       "p": "〈라파엘〉은 양익준, 문신우, 정주원 감독이 공동 연출하고 마테오AI스튜디오와 MBC C&I AI Contents Lab이 제작했으며, 삼백상회가 배급해 롯데시네마에서 단독 개봉합니다. 코리아타임스에 따르면 14개월에 걸쳐 만들었고, 인물의 외모와 배경, 목소리 연기, 음악, 효과음을 생성형 AI로 만들었으며 기획과 각본은 사람이 썼습니다. 상영관 수와 제작비는 공개되지 않았습니다."
+      },
+      {
+       "h": "",
+       "p": "양익준 감독은 MTN 인터뷰에서 전투 장면보다 두 인물이 종교를 두고 대화하는 장면이 가장 어려웠다고 말했고, AI 작품끼리가 아니라 기존 영화들과 경쟁하고 싶었다고 밝혔습니다. 정주원 감독은 유명 배우와 닮은 얼굴을 걸러내기 위해 이미지 검색과 유사도 확인 도구를 썼다고 설명했습니다. 이 작품은 지난 5월 칸 마르셰 뒤 필름의 Kling AI 행사에 초청된 바 있습니다."
+      },
+      {
+       "h": "",
+       "p": "MBC C&I는 이 밖에도 180분 분량 장편 2편과 시리즈 등 AI 콘텐츠 7편을 개발하고 있습니다. 〈라파엘〉의 개봉 첫 주 관객 수가 국내 AI 장편의 상업성을 보여 줄 다음 지표입니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "The Korea Times",
+       "url": "https://www.koreatimes.co.kr/entertainment/films/20261116/ai-movie-raphael-impresses-visually-lacks-fresh-plot"
+      },
+      {
+       "name": "MTN",
+       "url": "https://news.mtn.co.kr/article/2026111116260974407"
+      },
+      {
+       "name": "일간스포츠",
+       "url": "https://isplus.com/article/view/isp202611040106"
+      }
+     ]
+    },
+    {
+     "title": "네온, 〈Artificial〉 포스터에 'Artwork made by Humans' 표시",
+     "when": "11월 19일 공개",
+     "important": false,
+     "blocks": [
+      {
+       "h": "lead",
+       "p": "오픈AI와 샘 올트먼을 다룬 영화 〈Artificial〉의 새 포스터는 일부러 어설픈 AI 그림처럼 보이게 사람이 손으로 그린 작품입니다."
+      },
+      {
+       "h": "",
+       "p": "배급사 네온은 11월 19일 루카 구아다니노 감독, 앤드루 가필드 주연의 〈Artificial〉 포스터를 공개하고, 오른쪽 아래에 'Artwork made by Humans'라는 표시를 넣었습니다. 반쯤 물에 잠긴 금문교, 거꾸로 나는 비행기, 언덕으로 이어지는 도로처럼 AI 이미지에서 흔히 보이는 오류를 의도적으로 그려 넣었고, 일러스트레이터 마이크 톰프슨과 크리에이티브 스튜디오 Gravillis가 작업했습니다. 네온은 제작 과정을 담은 영상도 함께 공개했습니다."
+      },
+      {
+       "h": "",
+       "p": "이 영화는 아마존 MGM이 배급에서 손을 뗀 뒤 네온이 판권을 가져갔습니다."
+      },
+      {
+       "h": "",
+       "p": "〈Artificial〉은 12월 25일 미국 일부 극장에서 개봉한 뒤 1월 8일 전국으로 확대됩니다."
+      }
+     ],
+     "sources": [
+      {
+       "name": "Fast Company",
+       "url": "https://www.fastcompany.com/91646772/artificial-movie-poster-sam-altman-ai-slop-made-by-humans"
+      },
+      {
+       "name": "World of Reel",
+       "url": "https://www.worldofreel.com/blog/2026/11/19/luca-guadagninos-artificial-gets-a-fake-ai-poster-made-by-humans"
+      }
+     ]
+    }
+   ],
+   "takeaways": [
+    "1 · 대형 감독의 상업 영화에서도 생성형 AI 사용이 관객 반발의 대상이 되면서, 사용 여부를 어떻게 밝히느냐가 흥행 변수로 떠오르고 있습니다.",
+    "2 · 영화제마다 출품 자격이 갈리면서 AI 작품이 상영될 수 있는 경로가 영화제별로 달라지고 있습니다.",
+    "4 · 사람이 만들었다는 표시가 마케팅 소재가 될 만큼, AI 사용 여부가 관객의 작품 평가에 영향을 주고 있습니다.",
+    "전망 · 〈라파엘〉(11월 25일)과 〈Gods Don’t Give Gifts〉(12월 4일)의 극장 성적이 AI 장편 상업성의 다음 시험대입니다."
+   ],
+   "watchlist": [
+    "〈라파엘〉 11월 25일 롯데시네마 단독 개봉 후 상영 규모와 관객 수",
+    "〈The Further Mis-Adventures of Cliff Booth〉 11월 25일 아이맥스 개봉 성적과 AI 논란의 영향",
+    "〈Gods Don’t Give Gifts〉 12월 4일 미국·영국 제한 개봉 결과",
+    "〈Sanxingdui〉 최종 흥행과 보나필름의 후속 AI 작품 계획"
+   ],
+   "note": "지난주 watchlist 세 항목은 이번 주 새 지표가 나오지 않았습니다. 〈라파엘〉과 〈Gods Don’t Give Gifts〉는 아직 개봉 전이고, 〈Sanxingdui〉의 최종 흥행 수치와 보나필름의 후속 계획은 새로 확인되지 않았습니다.",
+   "videos": [
+    {
+     "title": "The Further Mis-Adventures of Cliff Booth 최종 예고편",
+     "url": "https://www.youtube.com/watch?v=PzzYXOAncgs",
+     "note": "넷플릭스 공식 예고편"
+    }
+   ],
+   "source": "claude",
+   "image": "images/ai-2026-11-23.jpg",
+   "image_credit": "The Further Mis-Adventures of Cliff Booth · Netflix 공식 예고편(YouTube)"
+  },
+  {
+   "category": "picks",
+   "date": "2026-11-23",
+   "issue": 2,
+   "title": "이번 주 레퍼런스 13편",
+   "summary": "뮤직비디오 6편, 광고·브랜드필름 4편, 사진 3편.",
+   "range": "2026년 11월 9일~23일",
+   "works": [
+    {
+     "type": "뮤직비디오",
+     "title": "Queens Of The Stone Age 〈From The Cliff〉",
+     "maker": "감독 Nathalia Pizarro · 촬영 Brent Mata · 각본 Joshua Homme, Nathalia Pizarro",
+     "when": "11월 18일 Promonews 소개",
+     "facts": [
+      "새 앨범 수록곡의 뮤직비디오로, 프런트맨 조시 옴과 텍사스 출신 배우 겸 아티스트 카이먼 카자지안이 캘리포니아의 은신처에 머무는 연인을 연기합니다.",
+      "옴과 피사로 감독이 함께 각본을 쓴 범죄 드라마 형식이며, 피사로 감독이 편집까지 맡았습니다.",
+      "같은 앨범의 다른 코믹한 뮤직비디오들과 달리 어두운 비밀이 드러나는 서사로 전개됩니다."
+     ],
+     "basis": {
+      "kind": "작품성",
+      "text": "Promonews 'Pick of the Day' 선정"
+     },
+     "link": "https://www.youtube.com/watch?v=mCzCi6gaVB4",
+     "sources": [
+      {
+       "name": "Promonews",
+       "url": "https://www.promonews.tv/videos/2026/11/18/queens-stone-age-cliff-nathalia-pizarro/96980"
+      }
+     ],
+     "image": "images/picks-2026-11-23-1.jpg"
+    },
+    {
+     "type": "뮤직비디오",
+     "title": "Kojaque 〈That's Gonna Be Me〉",
+     "maker": "감독 Kojaque, Robert Bass · 제작 Pulse Films · 촬영 Jed Darlington-Roberts",
+     "when": "11월 18일 Promonews 소개",
+     "facts": [
+      "아일랜드 래퍼 코자크가 오랜 연출 파트너 로버트 배스와 함께 직접 연출했습니다.",
+      "코자크가 낡은 제록스 복사기 유리판에 얼굴을 눌러 대고 노래하는 장면, 모시핏처럼 몰린 군중 속 퍼포먼스, 코자크 얼굴이 립싱크하는 지폐 애니메이션이 번갈아 나옵니다.",
+      "군중 속 다른 사람들도 차례로 복사기 유리판에 눌리는 장면이 반복됩니다."
+     ],
+     "basis": {
+      "kind": "작품성",
+      "text": "Promonews 'Pick of the Day' 선정"
+     },
+     "link": "https://www.youtube.com/watch?v=57Da0_FfxsM",
+     "sources": [
+      {
+       "name": "Promonews",
+       "url": "https://www.promonews.tv/videos/2026/11/18/kojaque-thats-gonna-be-me-kojaque-robert-bass/97008"
+      }
+     ],
+     "image": "images/picks-2026-11-23-2.jpg"
+    },
+    {
+     "type": "뮤직비디오",
+     "title": "XG 〈Depends〉",
+     "maker": "감독 Anthony Yano Hays · 촬영 Petter Moen Jensen · 안무 Sienna Lalau · 미술 Emi Kaneko",
+     "when": "11월 17일 Promonews 소개",
+     "facts": [
+      "7인조 걸그룹 XG의 컴백 뮤직비디오로, 멤버마다 다른 세트와 안무, 각자의 곤충 아이콘을 배정했습니다.",
+      "멤버들이 춤을 추다 말고 다음 세트로 뛰어가는 장면을 반복해 걸그룹 뮤직비디오의 관습을 비틀었습니다.",
+      "안무는 UKMVA 후보에 올랐던 시에나 랄라우가 맡았고, 프로덕션 디자인과 애니메이션을 함께 썼습니다."
+     ],
+     "basis": {
+      "kind": "작품성",
+      "text": "Promonews 'Pick of the Day' 선정 · 신인 감독 부문 태그"
+     },
+     "link": "https://www.youtube.com/watch?v=ftDNJhhJ22k",
+     "sources": [
+      {
+       "name": "Promonews",
+       "url": "https://www.promonews.tv/videos/2026/11/17/xg-depends-anthony-yano-hays/96923"
+      }
+     ],
+     "image": "images/picks-2026-11-23-3.jpg"
+    },
+    {
+     "type": "뮤직비디오",
+     "title": "Tinie Tempah 〈The Night's Not Dead〉",
+     "maker": "감독 Yeeiid · 제작 Ocurens · 크리에이티브 디렉션·각본 Malu Lara · 촬영 Stephen Dunn",
+     "when": "11월 16일 Promonews 소개",
+     "facts": [
+      "새 앨범을 소개하는 대사 중심 단편으로, 클럽이 모두 문을 닫은 근미래 런던을 택시로 달리는 티니 템파와 기사 데스먼드를 따라갑니다.",
+      "현재 속도로 폐업이 이어지면 2029년 12월 31일이 영국의 마지막 밤 외출이 될 수 있다는 경고 문구로 시작합니다.",
+      "인플루언서, AI로 음악을 만드는 프로듀서, 가상 클럽에 들어가는 10대의 장면을 교차한 뒤 이스트 런던의 붐비는 클럽에서 끝납니다."
+     ],
+     "basis": {
+      "kind": "작품성",
+      "text": "Promonews 'Pick of the Day' 선정"
+     },
+     "link": "https://www.youtube.com/watch?v=bL_lnBvhEOA",
+     "sources": [
+      {
+       "name": "Promonews",
+       "url": "https://www.promonews.tv/videos/2026/11/16/tinie-tempah-nights-not-dead-yeeiid/96978"
+      }
+     ],
+     "image": "images/picks-2026-11-23-4.jpg"
+    },
+    {
+     "type": "뮤직비디오",
+     "title": "투모로우바이투게더 〈Angel Bite〉",
+     "maker": "빅히트 뮤직 · HYBE LABELS 공개",
+     "when": "11월 16일",
+     "facts": [
+      "9번째 미니앨범 〈PERFECT STORM〉 타이틀곡 뮤직비디오로, 다섯 멤버가 각기 다른 처지에서 무기력한 청춘을 연기합니다.",
+      "고정된 카메라로 멤버들의 표정과 행동을 담담하게 찍었고, 바람 빠진 풍선, 길에 붙은 껌, 잃어버린 진돗개를 찾는 전단 같은 소품으로 분위기를 만들었습니다.",
+      "동네 미용실과 낡은 건물 계단, 놀이터 회전 기구가 주요 공간으로 나옵니다."
+     ],
+     "basis": {
+      "kind": "화제성",
+      "text": "대형 아티스트 타이틀곡 · 스포츠경향, 미주중앙일보, 스타뉴스 등 보도"
+     },
+     "link": "https://www.youtube.com/watch?v=M9G4guYg-i8",
+     "sources": [
+      {
+       "name": "스포츠경향",
+       "url": "https://sports.khan.co.kr/en/article/202611162104007"
+      },
+      {
+       "name": "미주중앙일보",
+       "url": "https://www.koreadaily.com/article/20261116013949019"
+      },
+      {
+       "name": "스타뉴스",
+       "url": "https://www.starnewskorea.com/en/music/2026/11/16/2026111613230567384"
+      }
+     ],
+     "image": "images/picks-2026-11-23-5.jpg"
+    },
+    {
+     "type": "뮤직비디오",
+     "title": "에이티즈 〈UP〉",
+     "maker": "KQ엔터테인먼트 제작",
+     "when": "11월 13일",
+     "facts": [
+      "15번째 미니앨범 〈GOLDEN HOUR : Part.6〉 타이틀곡 뮤직비디오로, 앨범과 함께 11월 13일 공개됐습니다.",
+      "앞서 공개된 티저에서는 어두운 공간과 거대한 구조물 사이에 멤버들이 서고, 에이티즈 세계관의 핵심 오브제인 붉게 빛나는 정육면체 '소프로'가 다시 등장했습니다.",
+      "곡은 강한 브라스와 폭발적인 베이스를 결합한 트랙으로, 멤버 홍중과 민기가 앨범 다섯 곡 모두의 작사에 참여했습니다."
+     ],
+     "basis": {
+      "kind": "화제성",
+      "text": "빌보드 200 1위 3회 그룹의 타이틀곡 · 스포츠경향, 텐아시아, Bandwagon 등 보도"
+     },
+     "link": "https://www.youtube.com/watch?v=SGovymtCzvA",
+     "sources": [
+      {
+       "name": "스포츠경향",
+       "url": "https://sports.khan.co.kr/en/article/202611101810007"
+      },
+      {
+       "name": "Bandwagon",
+       "url": "https://www.bandwagon.asia/articles/ateez-break-through-their-limits-in-up-music-video-usher-in-golden-hour-part-6-ep"
+      },
+      {
+       "name": "텐아시아",
+       "url": "https://www.tenasia.co.kr/article/2026111356314"
+      }
+     ],
+     "image": "images/picks-2026-11-23-6.jpg"
+    },
+    {
+     "type": "광고",
+     "title": "Apple Pay 〈Market Mayhem〉",
+     "maker": "감독 Edgar Wright",
+     "when": "11월 9일",
+     "facts": [
+      "추격당하던 남자가 동네 가게로 뛰어들고, 계산원이 무기 대신 카드 단말기를 내미는 1분 분량의 액션 광고입니다.",
+      "에드거 라이트 감독이 성룡 등 홍콩 액션 영화에 대한 오마주라고 밝혔으며, 휩 줌과 빠른 컷, 소시지와 통째 황새치를 무기로 쓰는 장면으로 찍었습니다.",
+      "악당이 주인공의 아이폰을 빼앗아도 Face ID가 결제를 막는 장면으로 기능을 보여 줍니다."
+     ],
+     "basis": {
+      "kind": "작품성·화제성",
+      "text": "〈베이비 드라이버〉 에드거 라이트 감독 신작 · Famous Campaigns, MacDailyNews, B&T 등 보도"
+     },
+     "link": "https://www.youtube.com/watch?v=miUjxZ2ASRs",
+     "sources": [
+      {
+       "name": "Famous Campaigns",
+       "url": "https://www.famouscampaigns.com/2026/11/edgar-wright-turns-a-corner-shop-into-a-kung-fu-showdown-for-apple-pay/"
+      },
+      {
+       "name": "MacDailyNews",
+       "url": "https://macdailynews.com/2026/11/09/edgar-wright-turns-a-corner-store-into-high-octane-market-mayhem-in-new-apple-pay-ad/"
+      }
+     ],
+     "image": "images/picks-2026-11-23-7.jpg"
+    },
+    {
+     "type": "브랜드필름",
+     "title": "Johnnie Walker 〈A Keep Walking Film〉",
+     "maker": "감독 Damien Chazelle · 제작 Superprime Films · 출연 Sabrina Carpenter",
+     "when": "11월 10일",
+     "facts": [
+      "사브리나 카펜터와 조니워커의 다년 파트너십에서 나온 영상으로, 아카데미 수상 감독 데이미언 셔젤이 연출했습니다.",
+      "프랑스 누벨바그 영화에서 영감을 받아, 주변 세계가 바뀌는 가운데 카펜터가 재즈 바와 파티 장면을 누비는 구성으로 만들었습니다.",
+      "조니워커의 장기 캠페인 'Keep Walking'의 새 장으로 전 세계에 동시 공개됐습니다."
+     ],
+     "basis": {
+      "kind": "작품성·화제성",
+      "text": "아카데미 수상 감독 데이미언 셔젤 연출 · The Whiskey Wash, The Scotsman, Adweek 등 보도"
+     },
+     "link": "https://www.youtube.com/watch?v=T8WwhKYO0LA",
+     "sources": [
+      {
+       "name": "The Whiskey Wash",
+       "url": "https://thewhiskeywash.com/whiskey-news/johnnie-walker-unveils-sabrina-carpenter-film-by-chazelle/"
+      },
+      {
+       "name": "The Scotsman",
+       "url": "https://www.scotsman.com/must-read/sabrina-carpenter-stars-in-new-johnnie-walker-campaign-directed-by-damien-chazelle-9342547"
+      }
+     ],
+     "image": "images/picks-2026-11-23-8.jpg"
+    },
+    {
+     "type": "광고",
+     "title": "Apple 〈The Dreamer〉",
+     "maker": "감독 Melina Matsoukas · 촬영 Bradford Young · 아트워크 Hebru Brantley · TBWA\\Media Arts Lab · 제작 PRETTYBIRD, De La Revolución",
+     "when": "11월 12일",
+     "facts": [
+      "애플의 2026년 홀리데이 필름으로, 그림을 좋아하던 아이가 상처를 받고 그림을 숨기다가 부모에게 맥북 네오를 선물받아 다시 그리게 되는 약 4분짜리 무대사 영상입니다.",
+      "화면에 나오는 그림은 아이의 첫 낙서부터 마지막 애니메이션 캐릭터까지 모두 아티스트 히브루 브랜틀리가 아날로그 기법과 맥북 네오를 함께 써서 만들었습니다.",
+      "음악은 Strawberry Guy의 'Give Me a Dream'이며, 촬영은 브래드퍼드 영이 맡았습니다."
+     ],
+     "basis": {
+      "kind": "작품성·화제성",
+      "text": "애플 연례 홀리데이 필름 · 그래미 뮤직비디오 부문 수상 감독 멜리나 맷소카스 연출 · Famous Campaigns, MacDailyNews, TechCrunch 등 보도"
+     },
+     "link": "https://www.youtube.com/watch?v=Sp54mxnWjUM",
+     "sources": [
+      {
+       "name": "Famous Campaigns",
+       "url": "https://www.famouscampaigns.com/2026/11/apples-christmas-ad-follows-a-boy-who-learns-to-hide-his-drawings/"
+      },
+      {
+       "name": "MacDailyNews",
+       "url": "https://macdailynews.com/2026/11/12/apples-2026-holiday-film-the-dreamer-celebrates-creativity-and-belief-with-a-macbook-neo-gift/"
+      }
+     ],
+     "image": "images/picks-2026-11-23-9.jpg"
+    },
+    {
+     "type": "광고",
+     "title": "McDonald's 〈The Home Alone Meal〉",
+     "maker": "감독 Ramy Youssef, Amir Farhang · Wieden+Kennedy Toronto · 영국판 Leo UK",
+     "when": "11월 17일",
+     "facts": [
+      "맥컬리 컬킨이 〈나 홀로 집에〉 개봉 36년 만에 케빈 맥칼리스터 역으로 돌아와, 문 닫은 맥도날드 매장에 홀로 남겨진 상황을 연기합니다.",
+      "\"내가 또 모두를 사라지게 했어\"라는 대사로 시작해, 혼자 주문을 받는 시늉을 하고 맥플러리와 '빅 맥칼리스터'를 직접 만드는 장면이 이어집니다.",
+      "영화 속 피자 가게 이름을 딴 감자튀김 등 신메뉴와 함께 공개된 글로벌 캠페인입니다."
+     ],
+     "basis": {
+      "kind": "화제성",
+      "text": "글로벌 브랜드 시즌 대표 캠페인 · ABC7, Adweek, Famous Campaigns 등 보도"
+     },
+     "link": "https://www.youtube.com/watch?v=A4c6TvOxSko",
+     "sources": [
+      {
+       "name": "Adweek",
+       "url": "https://www.adweek.com/creativity/macaulay-culkin-is-home-alone-again-this-time-in-mcdonalds/"
+      },
+      {
+       "name": "ABC7",
+       "url": "https://abc7news.com/story/mcdonalds-debuts-new-home-alone-meal-macaulay-culkin-stars-kevin-ad/20052402/"
+      },
+      {
+       "name": "Famous Campaigns",
+       "url": "https://www.famouscampaigns.com/2026/11/mcdonalds-leaves-macaulay-culkin-home-alone-in-a-restaurant/"
+      }
+     ],
+     "image": "images/picks-2026-11-23-10.jpg"
+    },
+    {
+     "type": "사진",
+     "title": "Nico Therin 〈Zanzibar Football〉",
+     "maker": "사진 Nico Therin · 현지 제작 Baker & Co",
+     "when": "11월 16일 It's Nice That 소개",
+     "facts": [
+      "잔지바르의 흰 모래 해변에서 공을 차는 아이들을 찍은 시리즈로, 한낮의 짙은 파랑, 그림자가 길어지는 오후, 해가 진 뒤 세 차례 경기를 따로 열어 촬영했습니다.",
+      "작가는 하루 종일 선수들과 함께 뛰며 공중에 뜬 몸과 멈춘 공 같은 순간을 가까이에서 담았습니다.",
+      "작업은 시작과 끝이 없는 순서로 엮은 소프트커버 사진집으로 묶였습니다."
+     ],
+     "basis": {
+      "kind": "작품성",
+      "text": "It's Nice That 소개 · 같은 매체에 여러 차례 소개된 사진가의 신작 사진집"
+     },
+     "link": "https://www.itsnicethat.com/articles/nico-therin-photography-zanzibar-project-171126",
+     "sources": [
+      {
+       "name": "It's Nice That",
+       "url": "https://www.itsnicethat.com/articles/nico-therin-photography-zanzibar-project-171126"
+      }
+     ],
+     "image": "images/picks-2026-11-23-11.jpg"
+    },
+    {
+     "type": "사진",
+     "title": "Nikolai Voelcker 남성 우정 연작",
+     "maker": "사진 Nikolai Voelcker",
+     "when": "11월 17일 Creative Boom 소개",
+     "facts": [
+      "런던에서 활동하는 스위스 사진가가 집 안에서 어울리는 젊은 남성들을 연출해 찍은 연작입니다.",
+      "스포츠웨어와 디자이너 브랜드 옷, 일상 사물을 화면에 배치하고 여러 컷을 합성해 초현실적인 장면을 만들었습니다.",
+      "스위스 공영방송 SRF에서 일하며 쌓은 방송·영상 편집 경험이 연출 방식의 바탕이 됐다고 밝혔습니다."
+     ],
+     "basis": {
+      "kind": "작품성",
+      "text": "Creative Boom 사진 특집 소개"
+     },
+     "link": "https://www.creativeboom.com/inspiration/skull-caps-football-shirts-and-the-sweetness-of-male-friendship-in-nikolai-voelckers-photographs/",
+     "sources": [
+      {
+       "name": "Creative Boom",
+       "url": "https://www.creativeboom.com/inspiration/skull-caps-football-shirts-and-the-sweetness-of-male-friendship-in-nikolai-voelckers-photographs/"
+      }
+     ],
+     "image": "images/picks-2026-11-23-12.jpg"
+    },
+    {
+     "type": "사진",
+     "title": "Emily Stein 〈Aquasplash!〉",
+     "maker": "사진 Emily Stein",
+     "when": "11월 11일 It's Nice That 소개",
+     "facts": [
+      "런던의 사진가 에밀리 스타인이 이탈리아를 여행하며 색감이 화려하고 오래된 워터파크를 골라 찍은 시리즈입니다.",
+      "이전 작업과 달리 스타일링이나 연출 없이 관찰만으로 찍은 다큐멘터리 방식이며, 보정은 색 채도를 살짝 올린 정도라고 밝혔습니다.",
+      "사람뿐 아니라 미끄럼틀, 분홍색 사물함, 자판기 같은 구조물도 주요 피사체로 담았습니다."
+     ],
+     "basis": {
+      "kind": "작품성",
+      "text": "It's Nice That 소개"
+     },
+     "link": "https://www.itsnicethat.com/articles/emily-stein-aquasplash-photography-project-111126",
+     "sources": [
+      {
+       "name": "It's Nice That",
+       "url": "https://www.itsnicethat.com/articles/emily-stein-aquasplash-photography-project-111126"
+      }
+     ],
+     "image": "images/picks-2026-11-23-13.jpg"
+    }
+   ],
+   "source": "claude",
+   "image": "images/picks-2026-11-23-1.jpg"
   }
  ]
 }
